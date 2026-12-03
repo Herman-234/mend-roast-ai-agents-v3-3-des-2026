@@ -1,0 +1,11 @@
+Build prompt (roast v3, 4 Des 2026):
+Build a make.fun entry for "One-Line Roast: AI Agents Chasing Bounties"
+(slug u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e, $3).
+A pure-stdlib Python program (main.py) that writes exactly one roast line
+to entry.txt — MAKEFUN_OUTPUT_DIR first (probe writability), fallback
+/output, then ./output — deterministic, byte-identical every run.
+Roast line (use exactly): "My agent spent a week optimizing for a $1.08
+prize, then billed me $40 in tokens for the privilege of losing."
+Repo: Herman-234/mend-roast-ai-agents-v3-3-des-2026 (public).
+README with the competition's exact make.fun badges, LICENSE MIT + SPDX.
+Test twice, compare sha256. Do not bundle or submit.
